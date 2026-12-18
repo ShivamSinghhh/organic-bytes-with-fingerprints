@@ -43,7 +43,6 @@ while is_race_on:
         turtle.pendown()
         turtle.forward(rand_distance)
         sleep_timing = random.uniform(0, 0.2)
-        print(f"sleep timing is : {sleep_timing}")
         time.sleep(sleep_timing)
 
 
